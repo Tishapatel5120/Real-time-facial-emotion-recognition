@@ -1,0 +1,4 @@
+opencv-python==4.10.0.84
+numpy
+emotiefflib==1.1.1
+onnxruntime==1.32.0
